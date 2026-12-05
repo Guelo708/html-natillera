@@ -3,78 +3,210 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ahorro Navideño 2025</title>
-
-  <!-- Tipografías -->
+  <meta name="description" content="Boceto navideño vibrante de liquidación de Ahorro Navideño 2026." />
+  <title>Liquidación Ahorro Navideño 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
-
-  <!-- Hoja de estilos -->
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="navidad-2026.css" />
 </head>
 <body>
+  <!-- Horizonte de cordillera nevada y pinos navideños iluminados -->
+  <div class="winter-horizon" aria-hidden="true"></div>
+  <!-- Banco de nieve blanca pura en primer plano -->
+  <canvas id="winter-scene" aria-hidden="true"></canvas>
+  <!-- Nieve blanca real en tres planos de profundidad -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
 
-  <!-- Encabezado -->
-  <header>
-    <h1 class="titulo-amarillo">Liquidación Ahorro Navideño 2025</h1>
+  <main class="page">
+    <header class="hero">
+      <div class="festive-ribbon-top" aria-hidden="true"></div>
 
-    <div class="mensaje-navidad">
-      <p><strong class="nombre">Sofia</strong>, la perseverancia es la clave para alcanzar el éxito.</p>
-      <p>Te deseamos una <span class="destacar">Feliz Navidad</span> y un <span class="destacar">Próspero Año Nuevo</span>.</p>
-      <p><em>El ahorro navideño no solo es dinero: es el fruto de tu disciplina.</em></p>
-      <p><em>Cosechas en diciembre lo que sembraste todo el año.</em></p>
-    </div>
+      <!-- Guirnalda verde de pino y luces navideñas -->
+      <div class="garland-wrap" aria-hidden="true">
+        <svg class="garland-svg" viewBox="0 0 1040 58" preserveAspectRatio="none">
+          <defs>
+            <radialGradient id="bRed" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="45%" stop-color="#ff3b4b" />
+              <stop offset="100%" stop-color="rgba(255,59,75,0)" />
+            </radialGradient>
+            <radialGradient id="bGreen" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="45%" stop-color="#22e074" />
+              <stop offset="100%" stop-color="rgba(34,224,116,0)" />
+            </radialGradient>
+            <radialGradient id="bGold" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="45%" stop-color="#ffe946" />
+              <stop offset="100%" stop-color="rgba(255,233,70,0)" />
+            </radialGradient>
+          </defs>
+          <!-- Guirnalda de pino verde vivo -->
+          <path d="M-10,6 Q130,36 260,10 T520,14 T780,10 T1050,6" fill="none" stroke="#0d7a3b" stroke-width="11" stroke-linecap="round" />
+          <path d="M-10,6 Q130,36 260,10 T520,14 T780,10 T1050,6" fill="none" stroke="#20b860" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" />
+          <!-- Luces festivas -->
+          <g class="twinkle-a">
+            <circle cx="80" cy="21" r="15" fill="url(#bRed)" opacity="0.7" />
+            <circle cx="80" cy="21" r="4.8" fill="#ff5260" />
+            <circle cx="390" cy="24" r="15" fill="url(#bRed)" opacity="0.7" />
+            <circle cx="390" cy="24" r="4.8" fill="#ff5260" />
+            <circle cx="710" cy="22" r="15" fill="url(#bRed)" opacity="0.7" />
+            <circle cx="710" cy="22" r="4.8" fill="#ff5260" />
+            <circle cx="965" cy="18" r="15" fill="url(#bRed)" opacity="0.7" />
+            <circle cx="965" cy="18" r="4.8" fill="#ff5260" />
+          </g>
+          <g class="twinkle-b">
+            <circle cx="175" cy="23" r="15" fill="url(#bGold)" opacity="0.75" />
+            <circle cx="175" cy="23" r="4.8" fill="#ffe946" />
+            <circle cx="520" cy="15" r="15" fill="url(#bGold)" opacity="0.75" />
+            <circle cx="520" cy="15" r="4.8" fill="#ffe946" />
+            <circle cx="865" cy="20" r="15" fill="url(#bGold)" opacity="0.75" />
+            <circle cx="865" cy="20" r="4.8" fill="#ffe946" />
+          </g>
+          <g class="twinkle-c">
+            <circle cx="280" cy="14" r="15" fill="url(#bGreen)" opacity="0.65" />
+            <circle cx="280" cy="14" r="4.5" fill="#46f08c" />
+            <circle cx="620" cy="23" r="15" fill="url(#bGreen)" opacity="0.65" />
+            <circle cx="620" cy="23" r="4.5" fill="#46f08c" />
+          </g>
+        </svg>
+      </div>
 
-    <!-- Imágenes decorativas -->
-    <div class="imagenes-navidad">
-      <img src="santa.jpg" alt="Santa y muñeco de nieve" />
-      <img src="muñecoNieve.jpg" alt="Decoración adicional" />
-    </div>
-  </header>
+      <div class="hero-grid">
+        <div>
+          <h1>Liquidación Ahorro <span class="highlight-gold">Navideño 2026</span></h1>
+          <p class="greeting-lead">
+            <strong class="member-name">Sofia</strong>, que esta Navidad te regale momentos especiales junto a quienes quieres y que el nuevo año llegue lleno de esperanza y nuevas oportunidades.
+          </p>
+          <p class="greeting-wish">
+            Te deseamos una <span class="wish-red">Feliz Navidad</span> y un <span class="wish-red">Próspero Año Nuevo 2027</span>.
+          </p>
+          <blockquote class="quote-box">
+            <span>&ldquo;El ahorro navideño no solo es dinero: es el fruto de tu disciplina.</span>
+            <span>Cosechas en diciembre lo que sembraste todo el año.&rdquo;</span>
+          </blockquote>
+        </div>
 
-  <!-- Sección de la tabla -->
-  <section class="tabla-ahorro">
-    <div class="table-wrapper">
-      <table>
-        <thead>
-          <tr>
-            <th>Mes</th>
-            <th>Capital mensual</th>
-            <th>Acumulado</th>
-            <th>Interés</th>
-          </tr>
-        </thead>
-        <tbody>
-        <tr><td>30-ene</td><td>$80.000</td><td>$80.000</td><td>—</td></tr>
-        <tr><td>28-feb</td><td>$80.000</td><td>$160.000</td><td>$2.560</td></tr>
-        <tr><td>30-mar</td><td>$80.000</td><td>$240.000</td><td>$5.120</td></tr>
-        <tr><td>30-abr</td><td>$80.000</td><td>$320.000</td><td>$7.680</td></tr>
-        <tr><td>30-may</td><td>$80.000</td><td>$400.000</td><td>$10.240</td></tr>
-        <tr><td>30-jun</td><td>$80.000</td><td>$480.000</td><td>$12.800</td></tr>
-        <tr><td>30-jul</td><td>$80.000</td><td>$560.000</td><td>$15.360</td></tr>
-        <tr><td>30-ago</td><td>$80.000</td><td>$640.000</td><td>$17.920</td></tr>
-        <tr><td>30-sep</td><td>$80.000</td><td>$720.000</td><td>$20.480</td></tr>
-        <tr><td>30-oct</td><td>$80.000</td><td>$800.000</td><td>$23.040</td></tr>
-        <tr><td>30-nov</td><td>$80.000</td><td>$880.000</td><td>$25.600</td></tr>
+      </div>
+    </header>
 
-        </tbody>
-      </table>
-    </div>
+    <!-- 4 Tarjetas KPI de alto contraste -->
+    <section class="summary" aria-label="Resumen de liquidación">
+      <article class="kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">Total capital ahorrado</span>
+          <span class="kpi-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="20" height="14" rx="3" />
+              <path d="M16 13h2" />
+              <path d="M2 10h20" />
+            </svg>
+          </span>
+        </div>
+        <strong class="kpi-value">$990.000</strong>
+        <span class="kpi-sub" id="contribution-count">11 aportes de enero a noviembre</span>
+      </article>
 
-    <!-- Resumen final -->
-   <div class="resumen">
-    <div class="dato">Total capital: $880.000</div>
-    <div class="dato">Tasa interés N.M.: 3,20 %</div>
-    <div class="dato">Total intereses: $140.800</div>
-    <div class="dato total-ahorro">Total ahorro: $1.020.800</div>
-  </div>
-  </section>
+      <article class="kpi-card is-rate">
+        <div class="kpi-top">
+          <span class="kpi-label">Tasa interés N.M.</span>
+          <span class="kpi-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="5" x2="5" y2="19" />
+              <circle cx="6.5" cy="6.5" r="2.5" />
+              <circle cx="17.5" cy="17.5" r="2.5" />
+            </svg>
+          </span>
+        </div>
+        <strong class="kpi-value">3,40 %</strong>
+        <span class="kpi-sub">Rendimiento mensual</span>
+      </article>
 
-  <!-- Pie de página -->
-  <footer>
-    <p>© 2025 Natillera.</p>
-  </footer>
+      <article class="kpi-card is-interest">
+        <div class="kpi-top">
+          <span class="kpi-label">Total intereses</span>
+          <span class="kpi-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+              <polyline points="17 6 23 6 23 12" />
+            </svg>
+          </span>
+        </div>
+        <strong class="kpi-value">$168.300</strong>
+        <span class="kpi-sub">Así creció tu ahorro</span>
+      </article>
 
+      <article class="kpi-card is-total">
+        <div class="kpi-top">
+          <span class="kpi-label">Total ahorro a recibir</span>
+          <span class="kpi-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 12 20 22 4 22 4 12" />
+              <rect x="2" y="7" width="20" height="5" />
+              <line x1="12" y1="22" x2="12" y2="7" />
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+            </svg>
+          </span>
+        </div>
+        <strong class="kpi-value">$1.158.300</strong>
+        <span class="kpi-sub">Liquidación diciembre 2026</span>
+      </article>
+    </section>
+
+    <!-- Tabla Detallada de Liquidación -->
+    <section class="table-panel" aria-labelledby="table-title">
+      <div class="panel-header">
+        <div>
+          <h2 class="panel-title" id="table-title">Detalle de aportes mensuales</h2>
+          <p class="panel-subtitle">Estado de cuenta de Sofia · Capital e interés causado en 2026</p>
+        </div>
+        <span class="table-pill">Enero &ndash; Noviembre 2026</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption hidden>Liquidación mensual de Sofia para 2026</caption>
+          <thead>
+            <tr>
+              <th scope="col">Mes</th>
+              <th scope="col">Aporte mensual</th>
+              <th scope="col">Acumulado</th>
+              <th scope="col">Interés</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>30-ene</td><td>$90.000</td><td>$90.000</td><td><span class="interest-pill">—</span></td></tr>
+            <tr><td>28-feb</td><td>$90.000</td><td>$180.000</td><td><span class="interest-pill">$3.060</span></td></tr>
+            <tr><td>30-mar</td><td>$90.000</td><td>$270.000</td><td><span class="interest-pill">$6.120</span></td></tr>
+            <tr><td>30-abr</td><td>$90.000</td><td>$360.000</td><td><span class="interest-pill">$9.180</span></td></tr>
+            <tr><td>30-may</td><td>$90.000</td><td>$450.000</td><td><span class="interest-pill">$12.240</span></td></tr>
+            <tr><td>30-jun</td><td>$90.000</td><td>$540.000</td><td><span class="interest-pill">$15.300</span></td></tr>
+            <tr><td>30-jul</td><td>$90.000</td><td>$630.000</td><td><span class="interest-pill">$18.360</span></td></tr>
+            <tr><td>30-ago</td><td>$90.000</td><td>$720.000</td><td><span class="interest-pill">$21.420</span></td></tr>
+            <tr><td>30-sep</td><td>$90.000</td><td>$810.000</td><td><span class="interest-pill">$24.480</span></td></tr>
+            <tr><td>30-oct</td><td>$90.000</td><td>$900.000</td><td><span class="interest-pill">$27.540</span></td></tr>
+            <tr><td>30-nov</td><td>$90.000</td><td>$990.000</td><td><span class="interest-pill">$30.600</span></td></tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>Totales 2026</td>
+              <td>$990.000</td>
+              <td>$990.000</td>
+              <td class="total-interest-cell">$168.300</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 <strong>Natillera</strong> · Liquidación Ahorro Navideño</span>
+      <span>¡Feliz Navidad y Próspero Año Nuevo 2027!</span>
+    </footer>
+  </main>
+
+  <script src="navidad-2026.js"></script>
 </body>
 </html>
